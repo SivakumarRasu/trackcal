@@ -1,5 +1,6 @@
 import 'dart:convert';
-import 'dart:io';
+import 'package:flutter/foundation.dart';
+import 'package:http/http.dart' as http;
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/database/app_database.dart';
@@ -40,30 +41,23 @@ class ProductCatalog {
       throw StateError('Rate limit');
     }
     _lastRequest = now;
-    final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
+    final client = http.Client();
     try {
-      final request = await client.getUrl(
-        Uri.https('world.openfoodfacts.org', '/api/v2/product/$barcode.json', {
-          'fields': 'product_name,brands,nutriments,serving_quantity',
-        }),
-      );
-      request.headers.set(
-        HttpHeaders.userAgentHeader,
-        'TrackCal/1.0 (mobile barcode lookup)',
-      );
-      final response = await request.close().timeout(
-        const Duration(seconds: 10),
-      );
+      final response = await client
+          .get(
+            Uri.https(
+              'world.openfoodfacts.org',
+              '/api/v2/product/$barcode.json',
+              {'fields': 'product_name,brands,nutriments,serving_quantity'},
+            ),
+            headers: {
+              if (!kIsWeb) 'User-Agent': 'TrackCal/1.0 (mobile barcode lookup)',
+            },
+          )
+          .timeout(const Duration(seconds: 10));
       if (response.statusCode == 404) return null;
-      if (response.statusCode != 200) throw HttpException('Lookup unavailable');
-      final body =
-          jsonDecode(
-                await response
-                    .transform(utf8.decoder)
-                    .join()
-                    .timeout(const Duration(seconds: 10)),
-              )
-              as Map;
+      if (response.statusCode != 200) throw StateError('Lookup unavailable');
+      final body = jsonDecode(response.body) as Map;
       final product = body['product'] as Map?;
       final name = product?['product_name'] as String?;
       if (name == null || name.trim().isEmpty) return null;
@@ -102,13 +96,13 @@ class ProductCatalog {
             ),
           );
       return food;
-    } on SocketException {
+    } on http.ClientException {
       if (cached != null) {
         return Food.fromJson(cached['food'] as Map<String, dynamic>);
       }
       rethrow;
     } finally {
-      client.close(force: true);
+      client.close();
     }
   }
 }

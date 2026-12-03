@@ -1,4 +1,4 @@
-import 'dart:io';
+import 'package:flutter/foundation.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:flutter_timezone/flutter_timezone.dart';
 import 'package:timezone/data/latest_all.dart' as zones;
@@ -8,7 +8,9 @@ class JournalReminders {
   static const id = 714;
   final plugin = FlutterLocalNotificationsPlugin();
   Future<void> set(int? hour, int minute) async {
-    if (!Platform.isAndroid && !Platform.isIOS) {
+    if (kIsWeb ||
+        (defaultTargetPlatform != TargetPlatform.android &&
+            defaultTargetPlatform != TargetPlatform.iOS)) {
       throw UnsupportedError('Reminders require a mobile device');
     }
     await plugin.initialize(
@@ -33,7 +35,7 @@ class JournalReminders {
         .resolvePlatformSpecificImplementation<
           IOSFlutterLocalNotificationsPlugin
         >();
-    final allowed = Platform.isAndroid
+    final allowed = defaultTargetPlatform == TargetPlatform.android
         ? await android?.requestNotificationsPermission()
         : await ios?.requestPermissions(alert: true, sound: true);
     if (allowed != true) throw StateError('Notification permission denied');

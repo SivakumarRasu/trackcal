@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../app/theme.dart';
@@ -22,11 +23,13 @@ class ProfilePage extends ConsumerWidget {
     final owner = ref.watch(activeOwnerProvider);
     final profile = ref.watch(profileProvider(owner)).asData?.value;
     final identity = ref.watch(identityProvider).asData?.value;
-    final streakLabel = ref.watch(streakProvider).when(
-      data: (days) => '$days-Day Streak',
-      loading: () => 'Streak loading',
-      error: (_, _) => 'Streak unavailable',
-    );
+    final streakLabel = ref
+        .watch(streakProvider)
+        .when(
+          data: (days) => '$days-Day Streak',
+          loading: () => 'Streak loading',
+          error: (_, _) => 'Streak unavailable',
+        );
     final name = identity?.displayName?.trim().isNotEmpty == true
         ? identity!.displayName!.trim()
         : profile?.get('name').trim().isNotEmpty == true
@@ -403,11 +406,23 @@ class ProfilePage extends ConsumerWidget {
               ListTile(
                 leading: const Icon(Icons.favorite_outline),
                 title: const Text('Import device health data'),
-                subtitle: const Text(
-                  'Manually import recent weight, steps and active energy.',
+                subtitle: Text(
+                  kIsWeb
+                      ? 'Health imports are unavailable in a browser preview.'
+                      : 'Manually import recent weight, steps and active energy.',
                 ),
                 onTap: () async {
                   final messenger = ScaffoldMessenger.of(context);
+                  if (kIsWeb) {
+                    messenger.showSnackBar(
+                      const SnackBar(
+                        content: Text(
+                          'Health imports are unavailable in a browser preview.',
+                        ),
+                      ),
+                    );
+                    return;
+                  }
                   try {
                     final result = await ref
                         .read(healthImportProvider)
@@ -426,9 +441,7 @@ class ProfilePage extends ConsumerWidget {
                     if (context.mounted) {
                       messenger.showSnackBar(
                         const SnackBar(
-                          content: Text(
-                            'Health data is unavailable on this device.',
-                          ),
+                          content: Text('Health data is unavailable.'),
                         ),
                       );
                     }

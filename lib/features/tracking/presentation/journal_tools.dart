@@ -1,4 +1,4 @@
-import 'dart:io';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../authentication/data/accounts.dart';
@@ -33,7 +33,16 @@ class JournalTools extends ConsumerWidget {
             ListTile(
               leading: const Icon(Icons.notifications_outlined),
               title: const Text('Daily journal reminder'),
+              subtitle: kIsWeb
+                  ? const Text(
+                      'Reminders are unavailable in a browser preview.',
+                    )
+                  : null,
               onTap: () async {
+                if (kIsWeb) {
+                  notice(context, 'Journal reminders require a mobile device.');
+                  return;
+                }
                 final time = await showTimePicker(
                   context: context,
                   initialTime: const TimeOfDay(hour: 19, minute: 0),
@@ -48,11 +57,20 @@ class JournalTools extends ConsumerWidget {
               trailing: IconButton(
                 tooltip: 'Turn off reminder',
                 icon: const Icon(Icons.notifications_off_outlined),
-                onPressed: () => attempt(
-                  context,
-                  () => JournalReminders().set(null, 0),
-                  success: 'Reminder turned off',
-                ),
+                onPressed: () {
+                  if (kIsWeb) {
+                    notice(
+                      context,
+                      'Journal reminders require a mobile device.',
+                    );
+                    return;
+                  }
+                  attempt(
+                    context,
+                    () => JournalReminders().set(null, 0),
+                    success: 'Reminder turned off',
+                  );
+                },
               ),
             ),
             for (final csv in [false, true])
@@ -125,8 +143,7 @@ class JournalTools extends ConsumerWidget {
                   final photos = await repo.watch(kinds: ['photo']).first;
                   await repo.clear();
                   for (final item in photos) {
-                    final file = File(item.data['path'] as String);
-                    if (await file.exists()) await file.delete();
+                    await repo.deletePhotoFile(item.data['path'] as String);
                   }
                 }, success: 'Journal cleared');
               },

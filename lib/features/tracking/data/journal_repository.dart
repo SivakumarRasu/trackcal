@@ -1,10 +1,10 @@
 import 'dart:async';
 import 'dart:convert';
-import 'dart:io';
 import 'package:drift/drift.dart';
 import 'package:uuid/uuid.dart';
 import '../../../core/database/app_database.dart';
 import '../domain/tracking.dart';
+import 'photo_storage.dart';
 
 class JournalRepository {
   const JournalRepository(this.db, this.owner, {this.onChanged});
@@ -61,9 +61,8 @@ class JournalRepository {
 
   Future<void> put(Entry entry) async {
     final previous =
-        await (db.select(db.journalRecords)..where(
-              (t) => t.owner.equals(owner) & t.id.equals(entry.id),
-            ))
+        await (db.select(db.journalRecords)
+              ..where((t) => t.owner.equals(owner) & t.id.equals(entry.id)))
             .getSingleOrNull();
     await db
         .into(db.journalRecords)
@@ -132,8 +131,7 @@ class JournalRepository {
   Future<void> erase() async {
     final photos = await watch(kinds: ['photo']).first;
     for (final photo in photos) {
-      final file = File(photo.data['path'] as String);
-      if (await file.exists()) await file.delete();
+      await deleteProgressPhoto(photo.data['path'] as String);
     }
     await db.transaction(() async {
       await (db.delete(
@@ -153,4 +151,6 @@ class JournalRepository {
     );
     _notifyChanged();
   }
+
+  Future<void> deletePhotoFile(String path) => deleteProgressPhoto(path);
 }

@@ -1,14 +1,12 @@
-import 'dart:io';
 import 'dart:math' as math;
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:image_picker/image_picker.dart';
-import 'package:path/path.dart' as p;
-import 'package:path_provider/path_provider.dart';
-import 'package:uuid/uuid.dart';
 import '../../../app/theme.dart';
 import '../../../shared/journal_page.dart';
 import '../../profile/presentation/profile_providers.dart';
+import '../data/photo_storage.dart';
 import '../domain/tracking.dart';
 import 'tracking_providers.dart';
 import 'tracking_widgets.dart';
@@ -33,16 +31,11 @@ class _ProgressState extends ConsumerState<ProgressPage> {
         imageQuality: 80,
       );
       if (image == null) return;
-      final support = await getApplicationSupportDirectory();
-      final dir = await Directory(
-        p.join(support.path, 'progress'),
-      ).create(recursive: true);
-      final path = p.join(dir.path, const Uuid().v4());
-      await image.saveTo(path);
+      final path = await saveProgressPhoto(image);
       try {
         await repo.save('photo', day, {'name': 'Progress photo', 'path': path});
       } catch (_) {
-        await File(path).delete();
+        await deleteProgressPhoto(path);
         rethrow;
       }
     });
@@ -228,8 +221,7 @@ class _ProgressState extends ConsumerState<ProgressPage> {
                     final repo = ref.read(journalRepositoryProvider);
                     await attempt(context, () async {
                       await repo.remove(entry);
-                      final file = File(entry.data['path'] as String);
-                      if (await file.exists()) await file.delete();
+                      await repo.deletePhotoFile(entry.data['path'] as String);
                     });
                   },
                 ),
@@ -244,10 +236,15 @@ class _ProgressState extends ConsumerState<ProgressPage> {
               label: const Text('Log measurement'),
               onPressed: () => logMetric(context, ref, 'measurement'),
             ),
-            ActionChip(
-              label: const Text('Add private photo'),
-              onPressed: addPhoto,
-            ),
+            if (kIsWeb)
+              const Chip(
+                label: Text('Progress photos are unavailable in a browser.'),
+              )
+            else
+              ActionChip(
+                label: const Text('Add private photo'),
+                onPressed: addPhoto,
+              ),
           ],
         ),
       ],
@@ -981,14 +978,7 @@ class _PhotoEntries extends StatelessWidget {
       children: [
         for (final entry in entries)
           ListTile(
-            leading: Image.file(
-              File(entry.data['path'] as String),
-              width: 48,
-              height: 48,
-              fit: BoxFit.cover,
-              errorBuilder: (_, _, _) =>
-                  const Icon(Icons.broken_image_outlined),
-            ),
+            leading: progressPhotoImage(entry.data['path'] as String),
             title: Text(entry.name),
             subtitle: Text(entry.day),
             trailing: IconButton(

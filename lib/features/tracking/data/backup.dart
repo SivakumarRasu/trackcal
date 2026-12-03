@@ -1,9 +1,7 @@
 import 'dart:convert';
-import 'dart:io';
+import 'dart:typed_data';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
-import 'package:path/path.dart' as p;
-import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 import '../domain/tracking.dart';
 import 'journal_repository.dart';
@@ -13,27 +11,26 @@ class JournalBackup {
   final JournalRepository repo;
   Future<void> share(bool csv, Rect origin) async {
     final entries = await repo.export();
-    final temp = await getTemporaryDirectory();
-    final file = File(
-      p.join(
-        temp.path,
-        'nutritrack-${DateTime.now().millisecondsSinceEpoch}.${csv ? 'csv' : 'json'}',
-      ),
-    );
+    final name =
+        'nutritrack-${DateTime.now().millisecondsSinceEpoch}.${csv ? 'csv' : 'json'}';
     final content = csv
         ? _csv(entries)
         : jsonEncode({
             'version': 1,
             'entries': entries.map((e) => e.toJson()).toList(),
           });
-    try {
-      await file.writeAsString(content);
-      await SharePlus.instance.share(
-        ShareParams(files: [XFile(file.path)], sharePositionOrigin: origin),
-      );
-    } finally {
-      if (await file.exists()) await file.delete();
-    }
+    await SharePlus.instance.share(
+      ShareParams(
+        files: [
+          XFile.fromData(
+            Uint8List.fromList(utf8.encode(content)),
+            name: name,
+            mimeType: csv ? 'text/csv' : 'application/json',
+          ),
+        ],
+        sharePositionOrigin: origin,
+      ),
+    );
   }
 
   String _csv(List<Entry> entries) {
@@ -74,14 +71,17 @@ class JournalBackup {
       allowedExtensions: ['json'],
     );
     if (selection.isEmpty) return null;
-    final path = selection.single.path;
-    if (path == null) throw const FormatException('File unavailable');
-    final file = File(path);
-    if (await file.length() > 5 * 1024 * 1024) {
+    final file = selection.single;
+    const maxBytes = 5 * 1024 * 1024;
+    final length = await file.length();
+    if (length != null && length > maxBytes) {
       throw const FormatException('Backup exceeds limit');
     }
-    final document =
-        jsonDecode(await file.readAsString()) as Map<String, dynamic>;
+    final bytes = await file.readAsBytes();
+    if (bytes.length > maxBytes) {
+      throw const FormatException('Backup exceeds limit');
+    }
+    final document = jsonDecode(utf8.decode(bytes)) as Map<String, dynamic>;
     if (document['version'] != 1) {
       throw const FormatException('Backup version unsupported');
     }
