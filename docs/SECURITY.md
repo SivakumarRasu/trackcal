@@ -1,0 +1,2 @@
+# Security
+Private application support storage holds the SQLite file. SQLite encryption is not implemented. Android backup is disabled. The iOS runner requests backup exclusion on application support at startup. Verify on an iOS device before distribution. Firebase Authentication manages session tokens in configured builds. Cloud database access is disabled. A future cloud adapter must enforce owner-only rules and validate fields in the emulator. App Check complements authentication and rules. Never log user records or tokens.

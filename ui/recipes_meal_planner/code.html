@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary": "#ffffff", "inverse-surface": "#283044", "tertiary-fixed": "#c9e6ff", "on-tertiary-fixed": "#001e2f", "primary-fixed-dim": "#62df7d", "on-surface": "#131b2e", "tertiary-container": "#007cb1", "error": "#ba1a1a", "tertiary": "#00628d", "secondary": "#006a61", "secondary-fixed": "#89f5e7", "surface-container-low": "#f2f3ff", "outline-variant": "#bdcaba", "on-primary": "#ffffff", "on-surface-variant": "#3e4a3d", "primary": "#006b2c", "primary-container": "#00873a", "surface-variant": "#dae2fd", "on-error-container": "#93000a", "surface-container-highest": "#dae2fd", "on-secondary": "#ffffff", "on-background": "#131b2e", "primary-fixed": "#7ffc97", "on-tertiary-container": "#fcfcff", "on-error": "#ffffff", "on-secondary-fixed-variant": "#005049", "on-secondary-container": "#006f66", "secondary-fixed-dim": "#6bd8cb", "surface-container-high": "#e2e7ff", "surface": "#faf8ff", "on-primary-fixed-variant": "#005320", "inverse-primary": "#62df7d", "on-secondary-fixed": "#00201d", "on-primary-fixed": "#002109", "surface-dim": "#d2d9f4", "secondary-container": "#86f2e4", "surface-bright": "#faf8ff", "inverse-on-surface": "#eef0ff", "surface-container": "#eaedff", "outline": "#6e7b6c", "tertiary-fixed-dim": "#89ceff", "on-primary-container": "#f7fff2", "on-tertiary-fixed-variant": "#004c6e", "error-container": "#ffdad6", "background": "#faf8ff", "surface-tint": "#006e2d", "surface-container-lowest": "#ffffff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1rem", "margin": "1rem", "space-md": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-xl": "2rem", "space-lg": "1.5rem" }, "fontFamily": { "label-sm": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "headline-xl-mobile": ["Plus Jakarta Sans"], "body-md": ["Inter"], "label-md": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "body-lg": ["Inter"] }, "fontSize": { "label-sm": ["10px", { "lineHeight": "14px", "fontWeight": "700" }], "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "headline-lg-mobile": ["22px", { "lineHeight": "30px", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "headline-xl": ["36px", { "lineHeight": "44px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="NutriTrack AI Logo" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrC5oIlgLtkmmdG6RL_CTzMVOVGxqZ7A4oG0YSkC6VAPqJrUghkC0BiOfDro-9rcGKfDXpC_T7oxtCpw6xAqubhUJC5HbSMRetJsh8dc5ZJFXum72XNTRB7V0wlnlFN5JbIRTRMUv5_a-7Yo7GH_tDyqhEtgVoo8zPLduLJ9bYXNanWurePdWZkDNANBTzV2ilOm8lH5LMscgH70XFyz_fOaFfKRh5cKDPr47V20tsPwKQ"/><div class="flex flex-col min-w-0"><span class="text-label-sm font-label-sm text-primary uppercase tracking-wider">NutriTrack AI</span><h1 class="text-headline-sm font-headline-sm text-on-surface truncate">Recipes &amp; Meal Planner</h1></div></div><div class="flex items-center gap-space-sm shrink-0"><div class="flex items-center gap-space-xs bg-surface-container-high px-space-sm py-1 rounded-full text-secondary"><span class="material-symbols-outlined text-[16px]">local_fire_department</span><span class="text-label-sm font-label-sm">7d</span></div><button aria-label="User Profile" class="w-11 h-11 flex items-center justify-center rounded-full hover:opacity-90 active:scale-95 transition-transform" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMXAB1B5mnHlrm-9xU3Wi_IatUf0PHgMVFYvv1PpqM1uUy5PW4m9rQFHE438GAqRiQS6OpI5av6K1tyljRKXWakqZYNCqMQRMj6VPEZ_6DG7tdzamW9flrFKANmpXEO1KW2owdWKxR3QYVDUzSlJOVgMuF_G1PYpOHaiUpC7i8bFl1olVQ6U60Cjx0hKkZ9MFaV1eeA_RDP4-7bkAaowWyBoM1Kn3AznSzGVtLlGne"/></button></div></div></header><main class="flex-1 w-full bg-surface pt-16 pb-28"><div class="flex flex-col w-full px-gutter pb-space-xl pt-space-md gap-space-lg">
+<!-- Weekly Calendar Tabs -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="text-headline-md font-headline-md text-on-surface">Weekly Meal Plan</h2>
+<button class="flex items-center gap-space-xs text-secondary font-label-md hover:opacity-80 transition-opacity" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>This Week</span>
+</button>
+</div>
+<div class="flex gap-space-xs overflow-x-auto pb-space-xs no-scrollbar">
+<button class="flex flex-col items-center justify-center min-w-[48px] h-16 rounded-xl bg-surface-container-high text-on-surface font-label-md transition-all" type="button">
+<span class="text-body-sm text-on-surface-variant font-body-sm">Mon</span>
+<span class="text-headline-sm font-headline-sm mt-0.5">12</span>
+</button>
+<button class="flex flex-col items-center justify-center min-w-[48px] h-16 rounded-xl bg-surface-container-high text-on-surface font-label-md transition-all" type="button">
+<span class="text-body-sm text-on-surface-variant font-body-sm">Tue</span>
+<span class="text-headline-sm font-headline-sm mt-0.5">13</span>
+</button>
+<button class="flex flex-col items-center justify-center min-w-[48px] h-16 rounded-xl bg-primary text-on-primary font-label-md shadow-md scale-105" type="button">
+<span class="text-body-sm text-on-primary/80 font-body-sm">Wed</span>
+<span class="text-headline-sm font-headline-sm mt-0.5">14</span>
+</button>
+<button class="flex flex-col items-center justify-center min-w-[48px] h-16 rounded-xl bg-surface-container-high text-on-surface font-label-md transition-all" type="button">
+<span class="text-body-sm text-on-surface-variant font-body-sm">Thu</span>
+<span class="text-headline-sm font-headline-sm mt-0.5">15</span>
+</button>
+<button class="flex flex-col items-center justify-center min-w-[48px] h-16 rounded-xl bg-surface-container-high text-on-surface font-label-md transition-all" type="button">
+<span class="text-body-sm text-on-surface-variant font-body-sm">Fri</span>
+<span class="text-headline-sm font-headline-sm mt-0.5">16</span>
+</button>
+<button class="flex flex-col items-center justify-center min-w-[48px] h-16 rounded-xl bg-surface-container-high text-on-surface font-label-md transition-all" type="button">
+<span class="text-body-sm text-on-surface-variant font-body-sm">Sat</span>
+<span class="text-headline-sm font-headline-sm mt-0.5">17</span>
+</button>
+<button class="flex flex-col items-center justify-center min-w-[48px] h-16 rounded-xl bg-surface-container-high text-on-surface font-label-md transition-all" type="button">
+<span class="text-body-sm text-on-surface-variant font-body-sm">Sun</span>
+<span class="text-headline-sm font-headline-sm mt-0.5">18</span>
+</button>
+</div>
+</div>
+<!-- AI Meal Suggestion Banner -->
+<div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-tertiary-container to-secondary-container p-space-md text-on-tertiary-container shadow-md">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-white/10 blur-xl"></div>
+<div class="relative z-10 flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-xl bg-white/20 backdrop-blur-md flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-white text-[22px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-space-xs mb-1">
+<span class="text-label-sm uppercase tracking-wider text-white/90">AI Chef Recommendation</span>
+</div>
+<h3 class="text-headline-sm text-white font-headline-sm mb-1 truncate">Avocado &amp; Poached Egg Toast</h3>
+<p class="text-body-sm text-white/90 mb-3 line-clamp-2">High protein and healthy fats tailored to your post-workout recovery goal today.</p>
+<div class="flex items-center gap-space-sm">
+<span class="px-2 py-0.5 rounded-full bg-white/20 text-white text-label-sm">380 kcal</span>
+<span class="px-2 py-0.5 rounded-full bg-white/20 text-white text-label-sm">P: 22g</span>
+<span class="px-2 py-0.5 rounded-full bg-white/20 text-white text-label-sm">C: 30g</span>
+</div>
+</div>
+<button class="self-center px-space-md py-2 rounded-xl bg-white text-on-tertiary-container font-label-md hover:bg-white/90 active:scale-95 transition-all shadow-sm shrink-0" type="button">
+        Apply
+      </button>
+</div>
+</div>
+<!-- Daily Meal Slots (Breakfast, Lunch, Dinner) -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Wednesday Schedule</h3>
+<span class="text-body-sm text-on-surface-variant">1,450 / 2,000 kcal</span>
+</div>
+<!-- Breakfast Slot -->
+<div class="rounded-2xl bg-surface-container-low p-space-md shadow-sm transition-all hover:shadow-md">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">wb_sunny</span>
+</div>
+<div>
+<h4 class="text-label-lg font-label-lg text-on-surface">Breakfast</h4>
+<span class="text-body-sm text-on-surface-variant">Recommended 7:30 AM</span>
+</div>
+</div>
+<span class="text-label-md text-primary font-label-md">420 kcal</span>
+</div>
+<!-- Planned Meal Item -->
+<div class="flex items-center gap-space-md bg-surface p-space-sm rounded-xl">
+<img class="w-14 h-14 rounded-lg object-cover shrink-0" data-alt="A vibrant gourmet bowl of creamy Greek yogurt topped with fresh mixed berries, chia seeds, and a drizzle of golden honey, photographed in soft morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDTpuqUWAfLQsSv94ItkWVbfn59yZxSkZHnaN75mXpp7t05_2jrfCXOaZXJMVVkjZhsusJRMUklu_Qnf5zv3GKcrvIOxt3dI_BFlyjJfHPfR06_pqw5-JzpX7VjGuKqtPAtpdAFUnt0hmDhvwAbXUHL4sFyuloTCYt0P73x6Ks4MYnBtd50qMnK1NvTh1GfTFEeIYu2bgbZHk6t7HmJOmcLEDTP2ObQG1em4CKTVpc"/>
+<div class="flex-1 min-w-0">
+<h5 class="text-label-md font-label-md text-on-surface truncate">Berry Protein Yogurt Bowl</h5>
+<p class="text-body-sm text-on-surface-variant truncate">P: 28g • C: 45g • F: 8g</p>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors" title="Add to Diary" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Lunch Slot -->
+<div class="rounded-2xl bg-surface-container-low p-space-md shadow-sm transition-all hover:shadow-md">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">light_mode</span>
+</div>
+<div>
+<h4 class="text-label-lg font-label-lg text-on-surface">Lunch</h4>
+<span class="text-body-sm text-on-surface-variant">Recommended 1:00 PM</span>
+</div>
+</div>
+<span class="text-label-md text-secondary font-label-md">650 kcal</span>
+</div>
+<div class="flex items-center gap-space-md bg-surface p-space-sm rounded-xl">
+<img class="w-14 h-14 rounded-lg object-cover shrink-0" data-alt="A colorful Mediterranean grilled chicken salad with crisp romaine lettuce, cherry tomatoes, cucumbers, kalamata olives, and feta cheese, drizzled with olive oil." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBVb8jl2gs3cFjk59nHIifNo3klpZtA2ghgE19BFVCAV_tVS4BB4--qHb7Ke8mGvX7GJ2VgHcchDie07lMfSf1brkcvOFBhAI36GPp8Ux7vhPjY2QbTDHXAfOuOMkqxva-LV3FxRHJZSfD5eHS1sqiw8SrTTryhzPlr6bBiB7LPyWBgYbAlpZRgBeoXQqrpM8d-bxM4XrUIH7xLtQvbGzsxBhRH6DyCH43xS-0mcxA"/>
+<div class="flex-1 min-w-0">
+<h5 class="text-label-md font-label-md text-on-surface truncate">Mediterranean Grilled Chicken Salad</h5>
+<p class="text-body-sm text-on-surface-variant truncate">P: 42g • C: 18g • F: 24g</p>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-secondary hover:bg-secondary hover:text-on-secondary transition-colors" title="Add to Diary" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Dinner Slot (Empty/Add state) -->
+<div class="rounded-2xl bg-surface-container-low p-space-md shadow-sm border border-dashed border-outline-variant/50">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-tertiary/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">dark_mode</span>
+</div>
+<div>
+<h4 class="text-label-lg font-label-lg text-on-surface">Dinner</h4>
+<span class="text-body-sm text-on-surface-variant">Not planned yet</span>
+</div>
+</div>
+<span class="text-label-md text-on-surface-variant font-label-md">Target: 600 kcal</span>
+</div>
+<button class="w-full py-3 rounded-xl bg-surface hover:bg-surface-container text-primary font-label-md flex items-center justify-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Choose Recipe for Dinner</span>
+</button>
+</div>
+</div>
+<!-- Custom Recipe Manager -->
+<div class="flex flex-col gap-space-md mt-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">My Custom Recipes</h3>
+<p class="text-body-sm text-on-surface-variant">Saved culinary creations &amp; favorites</p>
+</div>
+<button class="px-space-sm py-2 rounded-xl bg-primary text-on-primary font-label-md flex items-center gap-space-xs hover:bg-primary-container transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>New Recipe</span>
+</button>
+</div>
+<!-- Recipe Search Filter -->
+<div class="relative">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</span>
+<input class="w-full h-12 pl-10 pr-4 rounded-xl bg-surface-container-low text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary transition-all" placeholder="Search your recipes or ingredients..." type="text"/>
+</div>
+<!-- Recipe List Cards -->
+<div class="flex flex-col gap-space-md">
+<!-- Recipe Card 1 -->
+<div class="rounded-2xl bg-surface-container-low p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-start gap-space-md">
+<img class="w-20 h-20 rounded-xl object-cover shrink-0" data-alt="A warm bowl of creamy garlic herb salmon with roasted asparagus and sweet potato wedges, plated elegantly on a dark rustic ceramic dish." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg9hpSUAIBcO1n_Cfo5dZlIdFzBwgEA5dWdQgdVAm5zu7U0v6KxpKq7ogq9RlLc0X0gZC_Gf5THYSABhvq3P28fDqk6AQ1x9vu7otmfhWZWJ8tUFMq68YxEguWxoFbMVL2EQMb6d_V-sZVIpIOn8iyFd0QOH4Z_zMajj6ZtvPmyxiVkyr1OsoV7uIJ3vYFAHdbVDZ-neHwh4E4n9pF3SXKUaWfW-sXahaXx8KPcpuq"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="text-label-sm text-secondary font-label-sm uppercase tracking-wide">High Protein</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant text-body-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>25 mins</span>
+</div>
+</div>
+<h4 class="text-label-lg font-label-lg text-on-surface truncate mt-0.5">Garlic Herb Salmon &amp; Asparagus</h4>
+<p class="text-body-sm text-on-surface-variant line-clamp-1">Salmon fillet, fresh asparagus, olive oil, garlic cloves, lemon</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-surface-container-high">
+<div class="flex items-center gap-space-md text-body-sm">
+<span class="font-label-md text-on-surface">540 kcal</span>
+<span class="text-on-surface-variant">P: <strong class="text-on-surface">38g</strong></span>
+<span class="text-on-surface-variant">C: <strong class="text-on-surface">12g</strong></span>
+<span class="text-on-surface-variant">F: <strong class="text-on-surface">36g</strong></span>
+</div>
+<button class="px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md hover:bg-primary-container active:scale-95 transition-all text-body-sm shadow-sm flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[16px]">add_task</span>
+<span>Add to Diary</span>
+</button>
+</div>
+</div>
+<!-- Recipe Card 2 -->
+<div class="rounded-2xl bg-surface-container-low p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-start gap-space-md">
+<img class="w-20 h-20 rounded-xl object-cover shrink-0" data-alt="A stack of fluffy protein banana pancakes topped with sliced fresh banana, blueberries, and a drizzle of pure maple syrup on a white ceramic plate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPW9jlWvh4z54aYmZoYSB_mFRNVKg57J-DLri0i2_zAU4-VSsOhiHB8hwbIQJ7W0D5Clxpp3cIQo3nOHznfnl_A1NMH-E-Fd-hvVdAPx8wGXsswWLTWO-qBIwHHjGeFAJr-4m8sR-jaQnmgXXeWuq1nNkdEFwjs-vSKo0AxE2Y6pUVGunjbdFfW0cB6GqGsFOOZYhegUOk6SMl8BxyzY7RKBcMnUWUZfgnkEOftmLB"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="text-label-sm text-primary font-label-sm uppercase tracking-wide">Breakfast Favorite</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant text-body-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>15 mins</span>
+</div>
+</div>
+<h4 class="text-label-lg font-label-lg text-on-surface truncate mt-0.5">Fluffy Protein Banana Pancakes</h4>
+<p class="text-body-sm text-on-surface-variant line-clamp-1">Oats, ripe banana, whey protein powder, egg whites, almond milk</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-surface-container-high">
+<div class="flex items-center gap-space-md text-body-sm">
+<span class="font-label-md text-on-surface">350 kcal</span>
+<span class="text-on-surface-variant">P: <strong class="text-on-surface">26g</strong></span>
+<span class="text-on-surface-variant">C: <strong class="text-on-surface">42g</strong></span>
+<span class="text-on-surface-variant">F: <strong class="text-on-surface">6g</strong></span>
+</div>
+<button class="px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md hover:bg-primary-container active:scale-95 transition-all text-body-sm shadow-sm flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[16px]">add_task</span>
+<span>Add to Diary</span>
+</button>
+</div>
+</div>
+<!-- Recipe Card 3 -->
+<div class="rounded-2xl bg-surface-container-low p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-start gap-space-md">
+<img class="w-20 h-20 rounded-xl object-cover shrink-0" data-alt="A vibrant Quinoa and Roasted Tofu Buddha bowl with edamame, shredded purple cabbage, avocado slices, and a creamy tahini dressing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFvGSZ98HSkv-oKYl5IR5c8Kfnz-oMx_OnjrNPMOI3D8TjPAD3cFh0Oe6ckGpTy7o__KNBWFiuQ1kOMiS6yjV-8Jmw9cvjfoCYs2edg1Gbun3a1222Rg-_4a4lNG2reLLb27YgTAiUKCmm8aCd044XjygHDZT177hgqwKn1kFfz-2G0td0Bz0T7XulfuebnyNOFmUz75tYeCdShcXmyINI0rxcYU66Tmy16Yj7YeO8"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="text-label-sm text-tertiary font-label-sm uppercase tracking-wide">Plant-Based</span>
+<div class="flex items-center gap-space-xs text-on-surface-variant text-body-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>30 mins</span>
+</div>
+</div>
+<h4 class="text-label-lg font-label-lg text-on-surface truncate mt-0.5">Quinoa &amp; Roasted Tofu Bowl</h4>
+<p class="text-body-sm text-on-surface-variant line-clamp-1">Organic quinoa, extra firm tofu, edamame, avocado, tahini dressing</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-surface-container-high">
+<div class="flex items-center gap-space-md text-body-sm">
+<span class="font-label-md text-on-surface">480 kcal</span>
+<span class="text-on-surface-variant">P: <strong class="text-on-surface">22g</strong></span>
+<span class="text-on-surface-variant">C: <strong class="text-on-surface">54g</strong></span>
+<span class="text-on-surface-variant">F: <strong class="text-on-surface">20g</strong></span>
+</div>
+<button class="px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md hover:bg-primary-container active:scale-95 transition-all text-body-sm shadow-sm flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[16px]">add_task</span>
+<span>Add to Diary</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.05)]" data-active-classes="text-primary font-label-md"><div class="relative flex items-center justify-around h-16 px-space-xs max-w-lg mx-auto"><a class="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="text-label-sm font-label-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="diary" href="#"><span class="material-symbols-outlined text-[22px]">menu_book</span><span class="text-label-sm font-label-sm mt-0.5">Diary</span></a><a class="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="food-search-and-ai-scan" href="#"><span class="material-symbols-outlined text-[22px]">photo_camera</span><span class="text-label-sm font-label-sm mt-0.5">AI Scan</span></a><div class="relative flex items-center justify-center -top-5"><a class="w-14 h-14 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-[0_12px_28px_-6px_rgba(0,107,44,0.4),0_4px_12px_-2px_rgba(0,107,44,0.2)] hover:bg-primary-container active:scale-95 transition-transform ring-4 ring-surface" data-path="quick-log" href="#"><span class="material-symbols-outlined text-[28px]">add</span></a></div><a class="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="recipes-and-meal-planner" href="#"><span class="material-symbols-outlined text-[22px]">restaurant_menu</span><span class="text-label-sm font-label-sm mt-0.5">Meals</span></a><a class="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="progress" href="#"><span class="material-symbols-outlined text-[22px]">trending_up</span><span class="text-label-sm font-label-sm mt-0.5">Progress</span></a><a class="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[22px]">person</span><span class="text-label-sm font-label-sm mt-0.5">Profile</span></a></div></nav></body></html>

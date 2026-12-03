@@ -1,0 +1,482 @@
+[
+  {
+    "id": "usda-169704",
+    "name": "Brown rice, cooked",
+    "alias": "பழுப்பு அரிசி",
+    "source": "USDA FoodData Central - SR Legacy #169704",
+    "values": [
+      123.0,
+      2.74,
+      25.58,
+      0.97,
+      1.6,
+      0.24,
+      4.0
+    ],
+    "servingGrams": 202.0
+  },
+  {
+    "id": "usda-169757",
+    "name": "White rice, cooked",
+    "alias": "சாதம் வெள்ளை அரிசி",
+    "source": "USDA FoodData Central - SR Legacy #169757",
+    "values": [
+      130.0,
+      2.69,
+      28.17,
+      0.28,
+      0.4,
+      0.05,
+      1.0
+    ],
+    "servingGrams": 158.0
+  },
+  {
+    "id": "usda-171284",
+    "name": "Plain whole milk yogurt",
+    "alias": "தயிர் curd",
+    "source": "USDA FoodData Central - SR Legacy #171284",
+    "values": [
+      61.0,
+      3.47,
+      4.66,
+      3.25,
+      0.0,
+      4.66,
+      46.0
+    ],
+    "servingGrams": 170.0
+  },
+  {
+    "id": "usda-171477",
+    "name": "Roasted chicken breast",
+    "alias": "கோழி",
+    "source": "USDA FoodData Central - SR Legacy #171477",
+    "values": [
+      165.0,
+      31.02,
+      0.0,
+      3.57,
+      0.0,
+      0.0,
+      74.0
+    ],
+    "servingGrams": 140.0
+  },
+  {
+    "id": "usda-171844",
+    "name": "Plain chapati or roti, commercial",
+    "alias": "சப்பாத்தி",
+    "source": "USDA FoodData Central - SR Legacy #171844",
+    "values": [
+      297.0,
+      11.25,
+      46.36,
+      7.45,
+      4.9,
+      2.72,
+      409.0
+    ],
+    "servingGrams": 68.0
+  },
+  {
+    "id": "usda-171845",
+    "name": "Plain naan, commercial",
+    "alias": "நான்",
+    "source": "USDA FoodData Central - SR Legacy #171845",
+    "values": [
+      291.0,
+      9.62,
+      50.43,
+      5.65,
+      2.2,
+      3.55,
+      465.0
+    ],
+    "servingGrams": 90.0
+  },
+  {
+    "id": "usda-172421",
+    "name": "Boiled lentils, unsalted",
+    "alias": "பருப்பு dal",
+    "source": "USDA FoodData Central - SR Legacy #172421",
+    "values": [
+      116.0,
+      9.02,
+      20.13,
+      0.38,
+      7.9,
+      1.8,
+      2.0
+    ],
+    "servingGrams": 198.0
+  },
+  {
+    "id": "usda-173424",
+    "name": "Hard-boiled egg",
+    "alias": "முட்டை",
+    "source": "USDA FoodData Central - SR Legacy #173424",
+    "values": [
+      155.0,
+      12.58,
+      1.12,
+      10.61,
+      0.0,
+      1.12,
+      124.0
+    ],
+    "servingGrams": 136.0
+  },
+  {
+    "id": "usda-173757",
+    "name": "Boiled chickpeas, unsalted",
+    "alias": "கொண்டைக்கடலை sundal",
+    "source": "USDA FoodData Central - SR Legacy #173757",
+    "values": [
+      164.0,
+      8.86,
+      27.42,
+      2.59,
+      7.6,
+      4.8,
+      7.0
+    ],
+    "servingGrams": 164.0
+  },
+  {
+    "id": "usda-173944",
+    "name": "Raw banana",
+    "alias": "வாழைப்பழம்",
+    "source": "USDA FoodData Central - SR Legacy #173944",
+    "values": [
+      89.0,
+      1.09,
+      22.84,
+      0.33,
+      2.6,
+      12.23,
+      1.0
+    ],
+    "servingGrams": 225.0
+  },
+  {
+    "id": "usda-174075",
+    "name": "Whole wheat chapati or roti, frozen",
+    "alias": "கோதுமை சப்பாத்தி",
+    "source": "USDA FoodData Central - SR Legacy #174075",
+    "values": [
+      299.0,
+      7.85,
+      46.13,
+      9.2,
+      9.7,
+      2.93,
+      298.0
+    ],
+    "servingGrams": 43.0
+  },
+  {
+    "id": "usda-174076",
+    "name": "Whole wheat paratha, frozen",
+    "alias": "பரோட்டா parotta",
+    "source": "USDA FoodData Central - SR Legacy #174076",
+    "values": [
+      326.0,
+      6.36,
+      45.35,
+      13.2,
+      9.6,
+      4.15,
+      452.0
+    ],
+    "servingGrams": 79.0
+  },
+  {
+    "id": "usda-2705740",
+    "name": "Cheese, paneer",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2705740",
+    "alias": "paneer",
+    "values": [
+      299,
+      15.9,
+      22.5,
+      15.5,
+      0.0,
+      23.3,
+      185
+    ],
+    "servingGrams": 246
+  },
+  {
+    "id": "usda-2706437",
+    "name": "Chicken curry",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2706437",
+    "alias": "chicken kuzhambu",
+    "values": [
+      107,
+      6.48,
+      6.54,
+      6.48,
+      1.4,
+      2.56,
+      376
+    ],
+    "servingGrams": 240
+  },
+  {
+    "id": "usda-2706438",
+    "name": "Chicken curry with rice",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2706438",
+    "alias": "chicken rice",
+    "values": [
+      116,
+      4.96,
+      15.1,
+      4.0,
+      1.0,
+      1.56,
+      324
+    ],
+    "servingGrams": 200
+  },
+  {
+    "id": "usda-2706490",
+    "name": "Biryani with meat",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2706490",
+    "alias": "meat biriyani",
+    "values": [
+      145,
+      8.5,
+      12.2,
+      6.79,
+      1.0,
+      1.69,
+      98.0
+    ],
+    "servingGrams": 245
+  },
+  {
+    "id": "usda-2706538",
+    "name": "Biryani with chicken",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2706538",
+    "alias": "chicken biriyani",
+    "values": [
+      104,
+      7.15,
+      13.6,
+      2.38,
+      1.1,
+      1.88,
+      161
+    ],
+    "servingGrams": 196
+  },
+  {
+    "id": "usda-2707429",
+    "name": "Papad, grilled or broiled",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2707429",
+    "alias": "appalam papadum",
+    "values": [
+      371,
+      25.6,
+      59.9,
+      3.25,
+      18.6,
+      0.0,
+      1740.0
+    ],
+    "servingGrams": 9
+  },
+  {
+    "id": "usda-2707430",
+    "name": "Sambar, vegetable stew",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2707430",
+    "alias": "sambar sambhar",
+    "values": [
+      86.0,
+      4.33,
+      11.8,
+      2.71,
+      4.0,
+      1.97,
+      207
+    ],
+    "servingGrams": 248
+  },
+  {
+    "id": "usda-2707715",
+    "name": "Bread, paratha",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2707715",
+    "alias": "parotta",
+    "values": [
+      326,
+      6.36,
+      45.4,
+      13.2,
+      9.6,
+      4.15,
+      452
+    ],
+    "servingGrams": 70
+  },
+  {
+    "id": "usda-2708346",
+    "name": "Idli",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2708346",
+    "alias": "idly",
+    "values": [
+      128,
+      6.36,
+      25.0,
+      0.35,
+      5.8,
+      1.85,
+      252
+    ],
+    "servingGrams": 38
+  },
+  {
+    "id": "usda-2708347",
+    "name": "Dosa, plain",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2708347",
+    "alias": "dosai",
+    "values": [
+      210,
+      5.7,
+      37.0,
+      4.05,
+      1.8,
+      0.3,
+      309
+    ],
+    "servingGrams": 80
+  },
+  {
+    "id": "usda-2708730",
+    "name": "Samosa",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2708730",
+    "alias": "samosa",
+    "values": [
+      310,
+      5.14,
+      33.2,
+      17.5,
+      1.8,
+      1.28,
+      388
+    ],
+    "servingGrams": 25
+  },
+  {
+    "id": "usda-2708985",
+    "name": "Biryani with vegetables",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2708985",
+    "alias": "veg biriyani",
+    "values": [
+      109,
+      1.93,
+      17.9,
+      3.2,
+      1.2,
+      1.18,
+      177
+    ],
+    "servingGrams": 215
+  },
+  {
+    "id": "usda-2709128",
+    "name": "Upma",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2709128",
+    "alias": "uppuma",
+    "values": [
+      87.0,
+      1.98,
+      13.8,
+      2.64,
+      1.3,
+      1.61,
+      98.0
+    ],
+    "servingGrams": 170
+  },
+  {
+    "id": "usda-2709129",
+    "name": "Dosa, with filling",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2709129",
+    "alias": "masala dosa dosai",
+    "values": [
+      184,
+      5.46,
+      30.8,
+      4.27,
+      2.2,
+      1.1,
+      330
+    ],
+    "servingGrams": 523
+  },
+  {
+    "id": "usda-2709309",
+    "name": "Chutney",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2709309",
+    "alias": "chutney",
+    "values": [
+      246,
+      0.33,
+      60.6,
+      0.06,
+      1.0,
+      42.7,
+      802
+    ],
+    "servingGrams": 32
+  },
+  {
+    "id": "usda-2709631",
+    "name": "Palak Paneer",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2709631",
+    "alias": "spinach paneer",
+    "values": [
+      101,
+      5.42,
+      4.28,
+      7.02,
+      0.9,
+      1.89,
+      242
+    ],
+    "servingGrams": 100
+  },
+  {
+    "id": "usda-2710067",
+    "name": "Vegetable curry",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2710067",
+    "alias": "vegetable kurma",
+    "values": [
+      86.0,
+      1.6,
+      8.81,
+      5.27,
+      1.8,
+      3.18,
+      388
+    ],
+    "servingGrams": 240
+  },
+  {
+    "id": "usda-2710068",
+    "name": "Vegetable curry with rice",
+    "source": "USDA FoodData Central - FNDDS 2021-2023 #2710068",
+    "alias": "vegetable rice",
+    "values": [
+      103,
+      2.03,
+      16.5,
+      3.27,
+      1.3,
+      1.93,
+      331
+    ],
+    "servingGrams": 200
+  }
+]
